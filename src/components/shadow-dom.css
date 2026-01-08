@@ -1,0 +1,16 @@
+:host {
+  display: block;
+  padding: 20px;
+  border: 2px solid #2196F3;
+  border-radius: 8px;
+  background: white;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+h1 {
+  color: blue !important;
+  font-size: 24px;
+}

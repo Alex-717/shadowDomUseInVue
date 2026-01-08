@@ -1,0 +1,68 @@
+:host {
+  display: block;
+  padding: 20px;
+  border: 2px solid #2196F3;
+  border-radius: 8px;
+  background: white;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* 这里的样式会覆盖外部全局样式 */
+h1 {
+  color: blue !important;
+  font-size: 24px;
+}
+
+.test-style {
+  background-color: lightblue !important;
+  padding: 15px;
+  border-radius: 4px;
+  margin: 10px 0;
+}
+
+.root-shadow-demo {
+  text-align: center;
+}
+
+.root-shadow-demo h2 {
+  color: #2196F3;
+}
+
+.feature-list {
+  text-align: left;
+  max-width: 400px;
+  margin: 20px auto;
+}
+
+.feature-list li {
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+}
+
+button {
+  padding: 10px 20px;
+  background: #2196F3;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin: 5px;
+}
+
+button:hover {
+  background: #1976D2;
+}
+
+.demo-input {
+  margin: 15px 0;
+}
+
+.demo-input input {
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  width: 200px;
+}
